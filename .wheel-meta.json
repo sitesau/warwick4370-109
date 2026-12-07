@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1133,
+  "structure": "umbrella",
+  "slug": "warwick4370-109",
+  "project": "business-directory-warwick-myths-8f9deee46583c04725b936a1c69fa8",
+  "parent_t1_ref": "warwick4370-154",
+  "node_role": "feeder",
+  "money_target": "warwick4370.com.au",
+  "primary_kw": "business directory warwick myths",
+  "intended_url": "https://sitesau.github.io/warwick4370-109/",
+  "tier": "T2",
+  "writeback_nonce": "ff31afaaa788ca29",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/business-directory-warwick-planning-guide-d2a37e6035eef0e5df146/",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
